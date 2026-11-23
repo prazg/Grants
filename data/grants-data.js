@@ -5,12 +5,12 @@ window.NAAMII_PORTAL_DATA = {
     "portalName": "NAAMII Grant & Funding Radar",
     "organization": "Nepal Applied Mathematics and Informatics Institute for Research (NAAMII)",
     "countryContext": "Nepal (LMIC / ODA-Eligible South Asia / UNESCO-TWAS STLC)",
-    "lastUpdated": "2026-11-16",
-    "nextScheduledUpdate": "2026-11-23",
+    "lastUpdated": "2026-11-23",
+    "nextScheduledUpdate": "2026-11-30",
     "updateIntervalDays": 7,
     "version": "2026.11",
     "lastSyncStats": {
-      "syncedAtUtc": "2026-11-16T10:22:55Z",
+      "syncedAtUtc": "2026-11-23T11:31:54Z",
       "newGrantsAdded": 1,
       "deadlinesRolledOver": 0,
       "callsPromotedOpen": 0,
@@ -18,7 +18,7 @@ window.NAAMII_PORTAL_DATA = {
         "nih_guide_rss": "ok (0 matches)",
         "ukri_rss": "ok (0 matches)",
         "grants_gov_api": "ok (1 matches)",
-        "apnic_foundation_rss": "ok (0 matches)"
+        "apnic_foundation_rss": "ok (1 matches)"
       }
     }
   },
@@ -1608,6 +1608,36 @@ window.NAAMII_PORTAL_DATA = {
       "url": "https://www.grants.gov/search-results-detail/359003",
       "autoDiscovered": true,
       "discoveredAt": "2026-11-16"
+    },
+    {
+      "id": "apnic-announcing-the-2026-isif-asia-grants",
+      "title": "Announcing the 2026 ISIF Asia grants",
+      "funder": "APNIC Foundation / ISIF Asia",
+      "funderType": "Regional Tech Foundation",
+      "category": "AI Infrastructure",
+      "subcategories": [
+        "Asia-Pacific",
+        "Digital Infrastructure",
+        "Auto-Discovered"
+      ],
+      "naamiiGroups": [
+        "AI Infra & Compute",
+        "Education & ANAIS"
+      ],
+      "pathway": "Direct Lead",
+      "status": "Open Now",
+      "deadline": null,
+      "deadlineDisplay": "Open Call Announced (See APNIC Foundation post)",
+      "amountMin": 30000,
+      "amountMax": 150000,
+      "amountDisplay": "$10,000 – $150,000 USD (See Call Tier)",
+      "nepalEligibility": "Nepal is an eligible APNIC Asia-Pacific economy; registered non-profits and researchers in Nepal can apply directly.",
+      "summary": "The APNIC Foundation is pleased to announce the recipients of the 2026 Information Society Innovation Fund (ISIF Asia) grants. Nine projects have been selected, from all over the Asia Pacific. The post Announcing the 2026 ISIF Asia grants appeared first on APNIC Foundation .",
+      "naamiiStrategy": "Auto-discovered via weekly APNIC Foundation scan. High fit for NAAMII digital infrastructure and regional research.",
+      "fitScore": 92,
+      "url": "https://apnic.foundation/announcing-the-2026-isif-asia-grants/",
+      "autoDiscovered": true,
+      "discoveredAt": "2026-11-23"
     }
   ]
 };
