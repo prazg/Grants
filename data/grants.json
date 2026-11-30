@@ -3,13 +3,13 @@
     "portalName": "NAAMII Grant & Funding Radar",
     "organization": "Nepal Applied Mathematics and Informatics Institute for Research (NAAMII)",
     "countryContext": "Nepal (LMIC / ODA-Eligible South Asia / UNESCO-TWAS STLC)",
-    "lastUpdated": "2026-11-23",
-    "nextScheduledUpdate": "2026-11-30",
+    "lastUpdated": "2026-11-30",
+    "nextScheduledUpdate": "2026-12-07",
     "updateIntervalDays": 7,
     "version": "2026.11",
     "lastSyncStats": {
-      "syncedAtUtc": "2026-11-23T11:31:54Z",
-      "newGrantsAdded": 1,
+      "syncedAtUtc": "2026-11-30T12:40:40Z",
+      "newGrantsAdded": 0,
       "deadlinesRolledOver": 0,
       "callsPromotedOpen": 0,
       "sources": {
