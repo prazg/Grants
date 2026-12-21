@@ -5,20 +5,20 @@ window.NAAMII_PORTAL_DATA = {
     "portalName": "NAAMII Grant & Funding Radar",
     "organization": "Nepal Applied Mathematics and Informatics Institute for Research (NAAMII)",
     "countryContext": "Nepal (LMIC / ODA-Eligible South Asia / UNESCO-TWAS STLC)",
-    "lastUpdated": "2026-12-14",
-    "nextScheduledUpdate": "2026-12-21",
+    "lastUpdated": "2026-12-21",
+    "nextScheduledUpdate": "2026-12-28",
     "updateIntervalDays": 7,
     "version": "2026.11",
     "lastSyncStats": {
-      "syncedAtUtc": "2026-12-14T18:13:37Z",
-      "newGrantsAdded": 0,
-      "deadlinesRolledOver": 0,
+      "syncedAtUtc": "2026-12-21T09:54:57Z",
+      "newGrantsAdded": 1,
+      "deadlinesRolledOver": 2,
       "callsPromotedOpen": 0,
       "sources": {
         "nih_guide_rss": "ok (0 matches)",
         "ukri_rss": "ok (0 matches)",
         "grants_gov_api": "ok (1 matches)",
-        "apnic_foundation_rss": "ok (1 matches)"
+        "apnic_foundation_rss": "ok (2 matches)"
       }
     }
   },
@@ -614,9 +614,9 @@ window.NAAMII_PORTAL_DATA = {
         "Education & ANAIS"
       ],
       "pathway": "Individual / Fellowship",
-      "status": "Open Now",
-      "deadline": "2026-12-20",
-      "deadlineDisplay": "LOI Late Dec 2026 / Full App Early 2027",
+      "status": "Upcoming",
+      "deadline": "2027-12-20",
+      "deadlineDisplay": "Est. Dec 2027 (Last cycle closed 2026-12-20)",
       "amountMin": 100000,
       "amountMax": 125000,
       "amountDisplay": "Up to $125,000 USD (Stipend + Research Supplements)",
@@ -642,9 +642,9 @@ window.NAAMII_PORTAL_DATA = {
         "Fundamental ML, NLP & Vision"
       ],
       "pathway": "Direct Lead",
-      "status": "Open Now",
-      "deadline": "2026-12-15",
-      "deadlineDisplay": "Dec 2026 (AI Financial Health) + 2027 Themed Rounds",
+      "status": "Upcoming",
+      "deadline": "2027-12-15",
+      "deadlineDisplay": "Est. Dec 2027 (Last cycle closed 2026-12-15)",
       "amountMin": 125000,
       "amountMax": 315000,
       "amountDisplay": "£100,000 – £250,000 GBP",
@@ -1638,6 +1638,36 @@ window.NAAMII_PORTAL_DATA = {
       "url": "https://apnic.foundation/announcing-the-2026-isif-asia-grants/",
       "autoDiscovered": true,
       "discoveredAt": "2026-11-23"
+    },
+    {
+      "id": "apnic-announcing-isif-asia-s-2026-ipv6-grants",
+      "title": "Announcing ISIF Asia’s 2026 IPv6 grants",
+      "funder": "APNIC Foundation / ISIF Asia",
+      "funderType": "Regional Tech Foundation",
+      "category": "AI Infrastructure",
+      "subcategories": [
+        "Asia-Pacific",
+        "Digital Infrastructure",
+        "Auto-Discovered"
+      ],
+      "naamiiGroups": [
+        "AI Infra & Compute",
+        "Education & ANAIS"
+      ],
+      "pathway": "Direct Lead",
+      "status": "Open Now",
+      "deadline": null,
+      "deadlineDisplay": "Open Call Announced (See APNIC Foundation post)",
+      "amountMin": 30000,
+      "amountMax": 150000,
+      "amountDisplay": "$10,000 – $150,000 USD (See Call Tier)",
+      "nepalEligibility": "Nepal is an eligible APNIC Asia-Pacific economy; registered non-profits and researchers in Nepal can apply directly.",
+      "summary": "The APNIC Foundation is pleased to announce a new round of ISIF Asia IPv6 Deployment grants, following the initial round of 2026 ISIF Asia grants. The post Announcing ISIF Asia’s 2026 IPv6 grants appeared first on APNIC Foundation .",
+      "naamiiStrategy": "Auto-discovered via weekly APNIC Foundation scan. High fit for NAAMII digital infrastructure and regional research.",
+      "fitScore": 92,
+      "url": "https://apnic.foundation/announcing-isif-asias-2026-ipv6-grants/",
+      "autoDiscovered": true,
+      "discoveredAt": "2026-12-21"
     }
   ]
 };

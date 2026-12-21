@@ -1,5 +1,18 @@
 [
   {
+    "date": "2026-12-21",
+    "totalGrants": 55,
+    "newGrantsAdded": 1,
+    "deadlinesRolledOver": 2,
+    "callsPromotedOpen": 0,
+    "sources": {
+      "nih_guide_rss": "ok (0 matches)",
+      "ukri_rss": "ok (0 matches)",
+      "grants_gov_api": "ok (1 matches)",
+      "apnic_foundation_rss": "ok (2 matches)"
+    }
+  },
+  {
     "date": "2026-12-14",
     "totalGrants": 54,
     "newGrantsAdded": 0,
